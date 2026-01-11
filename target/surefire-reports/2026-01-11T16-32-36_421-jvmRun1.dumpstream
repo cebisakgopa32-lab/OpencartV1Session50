@@ -1,0 +1,27 @@
+# Created at 2026-01-11T16:32:47.885
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '(2026-01-11 16:32:46) [WARN ] [ShareMenu] menu init.'.
+
+# Created at 2026-01-11T16:32:47.886
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '(2026-01-11 16:32:46) [WARN ] MachineType get oemProductName: MitchellF'.
+
+# Created at 2026-01-11T16:32:47.886
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '(2026-01-11 16:32:46) [WARN ] [ShareMenu] select file path len = 114'.
+
+# Created at 2026-01-11T16:32:47.888
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '(2026-01-11 16:32:46) [WARN ] [ShareMenu] set menutype is SEND_TO_PHONE_MENU'.
+
+# Created at 2026-01-11T16:32:47.888
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '(2026-01-11 16:32:47) [ERROR] [ShareMenu] phone not connect.'.
+
+# Created at 2026-01-11T16:32:47.888
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '(2026-01-11 16:32:47) [WARN ] [HwShareMenu] start Show Hwshare Menu'.
+
+# Created at 2026-01-11T16:32:47.890
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '(2026-01-11 16:32:47) [ERROR] [hwShareMenu] clause is not agree'.
+
+# Created at 2026-01-11T16:32:47.890
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '(2026-01-11 16:32:47) [WARN ] [ShareMenu] invoke command.'.
+
+# Created at 2026-01-11T16:32:47.904
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '(2026-01-11 16:32:47) [WARN ] [ShareMenu] InvokeCommand isUnicode:1'.
+
